@@ -27,7 +27,7 @@ spiza mvp
 # backend
  - broker
    - mqtt based
-   - bridges 
+   - bridges web, mobile and backend
  - api
    - provides everything necessary for frontend
    - db access
